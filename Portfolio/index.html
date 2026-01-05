@@ -1,0 +1,149 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"> 
+
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+        <link rel="stylesheet" href="style.css">
+        <title>Portfolio</title>
+    </head>
+    <body>
+        <!-- NAVIGATION BAR -->
+
+        <nav>
+          <div class="left">
+            <a href="/">Argjend Stublla</a>
+          </div>
+          <div class="right">
+            <a href="http://github.com" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github"></i>
+              <span>Github</span>
+            </a>
+
+            <a href="http://instagram.com" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Instagram</span>
+            </a>
+
+            <a href="mailto:stubllaargjend@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+              <span>Email</span>
+            </a>
+          </div>
+        </nav>
+
+        <main>
+          <!-- SECTION 1: About Me -->
+          <section class="hero-section">
+           <div class="text">
+            <h2>Hi, I'm Argjend 👋 </h2>
+            <p>Hi, I’m Argjend — an upcoming programmer who’s 
+              actively learning and building. While I’m still 
+              early in my journey, I’m confident in my ability 
+              to learn, adapt, and improve through real practice.
+              This portfolio is my first complete project. I built it to turn
+                what I’ve learned into something real and to show that I don’t 
+                just study programming — I apply it. Every section of this site
+               reflects my current skills and my mindset of learning by doing.
+              I enjoy starting from the basics, understanding things properly,
+              and improving step by step. I’m excited to keep building, experimenting,
+                and growing — and this portfolio is just the beginning. </p>
+                <div class="links">
+                  <a href="#skills">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Skills</span>
+                  </a>
+                  <a href="#projects">
+                    <i class="fa-solid fa-pen"></i>
+                    <span>Work and Projects</span>
+                  </a>
+                  <a href="#contact">
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>Contact</span>
+                  </a>
+                </div>
+           </div>
+
+           <div class="headshot">
+            <img src="/images/imgi_88_6e599501252c23bcf02658617b29c894.jpg" alt="argjend headshot">
+          </div>
+          </section>
+
+          <!-- SECTION 2: Skills And Expertise -->
+          <section id="skills" class="skills-section">
+            <h2>Skills</h2>
+            <div class="text">
+              I’m primarily focused on front-end development, where I enjoy building clean, structured, and user-friendly interfaces using HTML and CSS, with growing experience in JavaScript.
+               This is currently the area I’m most passionate about and actively developing.
+                I’ve also had prior experience with Java and Python, which helped me build a strong foundation in programming logic and problem-solving.
+                While my main interest is front-end development, I’m open and motivated to explore back-end technologies in the near future to better understand how full applications work.
+                I have some basic exposure to servers and networking, which gave me general awareness of how systems communicate, even though it’s not my primary focus at the moment.
+            </div>
+
+            <div class="cells">
+              <div class="cell">
+                <img src="/images/html-logo.webp" alt="html logo">
+                <span>HTML</span>
+              </div>
+              <div class="cell">
+                <img src="/images/css-logo.webp" alt="css logo">
+                <span>CSS</span>
+              </div>
+              <div class="cell">
+                <img src="/images/javascript-logo.webp" alt="javascript logo">
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 3: Projects And Work -->
+          <section id="projects" class="projects-section">
+            <h2>Work and Projects</h2>
+            <div class="group">
+              <div class="person-details">
+                <img src="/images/photo 3.jpg" alt="closing tag">
+              </div>
+              <div class="text">
+                I’m at the beginning of my programming journey, but I’m actively learning by building real projects. 
+                This portfolio is my first complete project, created to showcase what I’ve learned so far. 
+                I’ve also built small beginner applications, like a simple calculator, to practice coding fundamentals and problem-solving.
+                I’m excited to continue creating more projects, experimenting with new ideas, and gradually taking on more complex challenges as my skills grow.
+                Each project is a step forward in my journey as a programmer.
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 4: Contact -->
+          <section id="contact" class="contact-section">
+            <h2>Contact</h2>
+
+            <div class="group">
+              <div class="text">
+                I’m always excited to connect with others, share ideas, or learn new things. 
+                Whether you have a question, suggestion, or opportunity, feel free to reach out — I’d love to hear from you!
+              </div>
+
+              <form>
+                <label for="name">Name</label>
+                <input type="text" id="name">
+
+                <label for="email">Email</label>
+                <input type="email" id="email">
+
+                <label for="message">Message</label>
+                <textarea  id="message"></textarea>
+
+                <button type="submit">Send Message</button>
+              </form>
+            </div>
+          </section>
+        </main>
+    </body>
+    </html>
